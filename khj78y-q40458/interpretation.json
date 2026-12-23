@@ -1,0 +1,504 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:47:00Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "372c865ce34fd305e4b4887ddf6367efd05256ab",
+    "generation_method": "hierarchical",
+    "source_file": "cod-s1552l_khj78y-q40458.xml"
+  },
+  "khj78y-q40458": {
+    "summary": "Palude argues that the power to consecrate lies wholly in the indelible priestly character. No holiness and no papal commission can give it to a non-priest, and no sin, heresy, excommunication, degradation or papal prohibition can take it from a priest. The Mass of a good and a bad priest is therefore equal as a sacrament and as the church's act, but the good priest's is worth more through his prayers. The question ends with rules on who may dispense the eucharist and from which priests it may be received.",
+    "claims": [
+      "Only a priest can consecrate, because consecration requires the priestly character.",
+      "Wicked, heretical, excommunicated and degraded priests truly consecrate, even against the pope's prohibition.",
+      "The pope has fullness of power over sacramentals but not over sacraments.",
+      "The Mass of a good priest is worth more than that of a bad one ex opere operantis, though equal ex opere operato and in the church's merit.",
+      "The sacraments must not be received from heretics, but may be received from sinful priests who are not suspended."
+    ],
+    "concepts": [
+      "power of consecration",
+      "sacramental character",
+      "papal power",
+      "unworthy ministers",
+      "heretics",
+      "value of the Mass"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "khj78y-q40458-d1e106",
+        "khj78y-q40458-d1e111",
+        "khj78y-q40458-d1e131",
+        "khj78y-q40458-d1e137",
+        "khj78y-q40458-d1e142",
+        "khj78y-q40458-d1e155",
+        "khj78y-q40458-d1e166",
+        "khj78y-q40458-d1e182",
+        "khj78y-q40458-d1e215",
+        "khj78y-q40458-d1e247",
+        "khj78y-q40458-d1e271",
+        "khj78y-q40458-d1e282",
+        "khj78y-q40458-d1e308",
+        "khj78y-q40458-d1e393",
+        "khj78y-q40458-d1e445",
+        "khj78y-q40458-d1e479",
+        "khj78y-q40458-d1e508",
+        "khj78y-q40458-d1e528",
+        "khj78y-q40458-d1e565",
+        "khj78y-q40458-d1e598",
+        "khj78y-q40458-d1e631",
+        "khj78y-q40458-d1e663",
+        "khj78y-q40458-d1e685",
+        "khj78y-q40458-d1e724"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e106": {
+    "summary": "Printed heading: distinction 13, question 1.",
+    "claims": [],
+    "concepts": [
+      "distinction 13"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q40458-d1e111": {
+    "summary": "Printed title of the distinction (whether heretics and excommunicates confect this sacrament) and its division into four questions: whether a non-priest can consecrate, whether a priest is bound to celebrate, on heretics, and whether several priests can consecrate the same host.",
+    "claims": [],
+    "concepts": [
+      "eucharistic consecration",
+      "heretics",
+      "division of the text"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q40458-d1e131": {
+    "summary": "Printed title of the question, badly garbled in the transcription; it seems to read 'On the priest required for consecrating'.",
+    "claims": [],
+    "concepts": [
+      "priesthood",
+      "eucharistic consecration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q40458-d1e137": {
+    "summary": "Printed marginal reference to a parallel in Thomas Aquinas, Summa theologiae III; the question number is garbled ('s4').",
+    "claims": [],
+    "concepts": [
+      "Thomas Aquinas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q40458-d1e142": {
+    "summary": "Opens the question whether a non-priest can consecrate, with an argument that he can: according to Chrysostom every holy person is a priest.",
+    "claims": [],
+    "concepts": [
+      "priesthood of the holy",
+      "eucharistic consecration",
+      "John Chrysostom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q40458-d1e155": {
+    "summary": "Argument to the contrary: a non-priest may not even dispense the body of Christ, so still less may he celebrate.",
+    "claims": [],
+    "concepts": [
+      "dispensing the eucharist",
+      "priesthood"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e142"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e166": {
+    "summary": "Divides the reply into four points: the question itself, whether a priest can celebrate against the pope's prohibition, whether the Mass of a good priest is worth more than that of a bad one, and the matter raised in the argument (who dispenses the sacrament).",
+    "claims": [],
+    "concepts": [
+      "division of the question",
+      "papal power",
+      "value of the Mass"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q40458-d1e182": {
+    "summary": "First conclusion on the first point: neither holiness nor a papal commission enables a non-priest to consecrate, because an act belongs only to one who has the corresponding power. As the pope cannot make a blind person see, he cannot make someone without the priestly character consecrate or absolve; the acts of the lower orders differ, since those orders give an official right to act, not the bare ability.",
+    "claims": [
+      "No holiness or papal commission enables a non-priest to consecrate or absolve.",
+      "The priestly character is properly the power to consecrate, bind and loose.",
+      "Acts of the lower orders can be performed by those without the order, because these orders confer an official power, not the ability as such."
+    ],
+    "concepts": [
+      "sacramental character",
+      "power of consecration",
+      "papal power",
+      "minor orders"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e166"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e215": {
+    "summary": "Second conclusion, held tentatively: the exorcist's office may be an exception among the lower orders, since it gives a special power to expel demons that others have only by a freely given grace. But as experience does not show exorcists regularly doing so, their act seems to be the saying of exorcisms rather than the actual expulsion; Martin's cure of a possessed man is therefore put down to miracle, not to the sacrament.",
+    "claims": [
+      "The exorcist's proper act seems to be to say the exorcisms rather than actually to expel demons.",
+      "Martin's deliverance of a possessed man was a miracle, not an effect of his order."
+    ],
+    "concepts": [
+      "exorcism",
+      "minor orders",
+      "miracle",
+      "Martin of Tours"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e182"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e247": {
+    "summary": "Third conclusion: holiness makes a person a priest in two senses, as a sacred guide to others by example and as one who offers himself to God as a living sacrifice, but it does not give power to consecrate or absolve, as heretics claim. The decretal 'Firmiter' (Una vero) is quoted against them: only a priest duly ordained according to the keys of the church can confect this sacrament.",
+    "claims": [
+      "Holiness makes one a priest only by example and by self-offering, not by power to consecrate or absolve.",
+      "It is heretical to say that holiness confers the power to consecrate."
+    ],
+    "concepts": [
+      "priesthood of the holy",
+      "self-offering",
+      "power of consecration",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e142",
+        "khj78y-q40458-d1e182"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e271": {
+    "summary": "Fourth conclusion: a non-priest who presumes in fact to celebrate incurs irregularity, by the canons on the unordained cleric who ministers.",
+    "claims": [
+      "A non-priest who presumes to celebrate becomes irregular."
+    ],
+    "concepts": [
+      "irregularity",
+      "unordained minister"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q40458-d1e282": {
+    "summary": "Fifth conclusion, on a case from canon law: an archdeacon who heard confessions because he had received the Holy Spirit by the laying on of hands was mistaken. The Spirit is given to a deacon at the laying on of hands, but not with the power to remit sins given to a priest; since he absolved as if a priest he became irregular, like a non-priest who baptizes solemnly.",
+    "claims": [
+      "A deacon does not receive with the laying on of hands the power to remit sins.",
+      "A deacon who absolves as if he were a priest incurs irregularity."
+    ],
+    "concepts": [
+      "laying on of hands",
+      "diaconate",
+      "absolution",
+      "irregularity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e271"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e308": {
+    "summary": "First conclusion on the second point: a priest can consecrate even if the pope forbids it, since over the true body of Christ the least priest has as much power as the pope or Peter. Over the mystical body bishops and pope can do more: the pope can delegate or later ratify sacramentals such as the consecration of churches, which draw their force from the church, but he cannot supply the effect of a sacrament where none took place, because he lacks Christ's power of excellence over the sacraments.",
+    "claims": [
+      "In consecrating Christ's true body the least priest can do as much as the pope, and can do it against the pope's prohibition.",
+      "The pope has fullness of power over sacramentals but not over sacraments.",
+      "Papal ratification cannot turn into a sacrament what was not one from the start."
+    ],
+    "concepts": [
+      "papal power",
+      "power of consecration",
+      "sacramentals",
+      "power of excellence",
+      "mystical body"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e166",
+        "khj78y-q40458-d1e182"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e393": {
+    "summary": "Second conclusion: the worst of men, even a Judas, consecrates if he is a priest. Palude rejects the argument that goodness cannot be required because the minister must know what is essential to the sacrament and cannot know his own goodness: a priest cannot evidently know the other essentials either, such as intention, his own baptism or valid ordination. The right reason is that the power of an art works without moral goodness, and so does the priestly character.",
+    "claims": [
+      "A wicked priest consecrates as truly as a good one.",
+      "A priest cannot know with evidence whether he consecrates, since he does not know for certain that he was baptized and ordained.",
+      "The power of the priestly character, like the skill of an art, operates independently of moral goodness."
+    ],
+    "concepts": [
+      "unworthy ministers",
+      "certainty about sacraments",
+      "sacramental character",
+      "intention of the minister",
+      "evidence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e308"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e445": {
+    "summary": "Third conclusion: heretics and schismatics also consecrate. More doubt is possible about those ordained by heretics, since a bishop ordains by virtue of an episcopal consecration that is only a sacramental and so seems more subject to the pope; but heretics ordained by Catholics certainly consecrate, as their power rests on a sacramental character over which the pope has no power, provided that they keep form and matter.",
+    "claims": [
+      "A heretical priest ordained by Catholics consecrates as truly as a Catholic, if he keeps the form and matter.",
+      "The pope has no power over the character impressed by a sacrament.",
+      "Episcopal consecration is a sacramental, not a sacrament."
+    ],
+    "concepts": [
+      "heretics",
+      "schismatics",
+      "power of consecration",
+      "sacramental character",
+      "episcopal consecration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e308",
+        "khj78y-q40458-d1e393"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e479": {
+    "summary": "Fourth conclusion: a suspended or excommunicated priest can consecrate but cannot absolve, because absolution requires, beyond the character, the subjection of the penitent, and so the key of jurisdiction as well as that of order. The pope can stop a priest consecrating only as he could stop someone seeing: by taking away the matter or cutting out his tongue.",
+    "claims": [
+      "Suspended and excommunicated priests keep the use of the key of order but not that of jurisdiction.",
+      "Such priests can consecrate but cannot absolve."
+    ],
+    "concepts": [
+      "excommunication",
+      "suspension",
+      "power of order and jurisdiction",
+      "absolution"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e308",
+        "khj78y-q40458-d1e445"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e508": {
+    "summary": "Fifth conclusion: a degraded priest, or one ordained by simony, also consecrates. He may not lawfully celebrate, but he keeps the order as an absolute power, so that even one standing on the ladder of the gallows could consecrate if he had the matter; while the whole cause remains, so does the whole effect.",
+    "claims": [
+      "Degradation and simony in ordination make celebration unlawful but do not remove the power to consecrate."
+    ],
+    "concepts": [
+      "degradation",
+      "simony",
+      "power of consecration",
+      "sacramental character"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e479"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e528": {
+    "summary": "Third point: although every priest consecrates, the Mass of a good priest is worth more than that of a bad one, both to the hearer and to the person for whom it is said. The sacrament and its value from the work done (ex opere operato) are equal, but the Mass also contains many prayers, and God hears the just rather than sinners, so it differs by the work of the doer. This concerns the priest's person only: a bad priest not cut off from the church still acts in its person, so the value from the church's merit is equal too.",
+    "claims": [
+      "The Mass has equal value ex opere operato whoever the priest is.",
+      "By the personal work of the celebrant the Mass of a good priest is worth more than that of a bad one, to the hearer and to the one for whom it is offered.",
+      "A bad priest who is not cut off from the church acts in its person, and on the side of the church's merit his Mass is of equal value."
+    ],
+    "concepts": [
+      "value of the Mass",
+      "ex opere operato",
+      "ex opere operantis",
+      "person of the church",
+      "unworthy ministers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e166",
+        "khj78y-q40458-d1e393"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e565": {
+    "summary": "Fourth point, first conclusion: only the priest is by office the dispenser of this sacrament, as he is its celebrant. The deacon has a partial office, dispensing the blood (as Laurence says), because the blood is given by means of a consecrated chalice, whereas the body is handled directly and so requires consecrated hands.",
+    "claims": [
+      "Only the priest dispenses the eucharist by office.",
+      "The deacon may by office dispense the blood but not the body, since only the body is touched directly by the hands."
+    ],
+    "concepts": [
+      "dispensing the eucharist",
+      "diaconate",
+      "consecrated hands",
+      "Laurence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e155"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e598": {
+    "summary": "Second conclusion: ministers below the deacon may not touch the sacred vessels while they contain the body and blood; the subdeacon may touch them empty, and acolytes may touch reliquaries. Lay people, however noble, may not carry relics or stand in the choir, from which Ambrose expelled the emperor, though Palude notes that nobody now enforces this.",
+    "claims": [
+      "Ministers below the deacon may not touch the vessels when they contain the body and blood of Christ.",
+      "Lay people of whatever rank should not carry relics or stand in the choir."
+    ],
+    "concepts": [
+      "sacred vessels",
+      "minor orders",
+      "laity",
+      "relics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e565"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e631": {
+    "summary": "Third conclusion: in necessity, when the priest is ill or absent, a deacon may carry the eucharist to the sick, but lower ministers may not. The story of Serapion, to whom a sick priest sent the eucharist by a boy, is a counter-example, which Palude sets aside: what ought to be done is the rule, not what has been done.",
+    "claims": [
+      "In necessity a deacon, but no lower minister, may carry the eucharist to the sick."
+    ],
+    "concepts": [
+      "viaticum",
+      "diaconate",
+      "necessity",
+      "Serapion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e565"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e663": {
+    "summary": "Fourth conclusion: a lay person may not dispense the body of Christ but may reverently pick it up if it is found, so that a priest can take it to its proper place. This is an act of safekeeping, not of consecrating or dispensing, and only things used by common law for those acts must be consecrated or blessed.",
+    "claims": [
+      "A lay person may reverently lift up a host that is found, in order to keep it safe."
+    ],
+    "concepts": [
+      "laity",
+      "reverence for the eucharist",
+      "sacred vessels"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e565"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e685": {
+    "summary": "Fifth conclusion, on heretics, schismatics, excommunicates and others cut off from the church: the eucharist and other sacraments must never be received from heretics, public or secret, and it is better to die without them, as the martyr king Hermenegild did. Secret excommunicates and simoniacs are to be avoided in secret, and in public only if this can be done without betraying them.",
+    "claims": [
+      "The eucharist must not be received from a heretic even at the point of death.",
+      "Secret excommunicates and simoniacs should be avoided publicly only where this does not betray them."
+    ],
+    "concepts": [
+      "heretics",
+      "excommunication",
+      "avoidance of ministers",
+      "Hermenegild",
+      "reception of the eucharist"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e445",
+        "khj78y-q40458-d1e479"
+      ]
+    }
+  },
+  "khj78y-q40458-d1e724": {
+    "summary": "Sixth conclusion, on criminal priests: one may hear Mass and receive the sacraments from a priest guilty of any crime, secret or public, unless he is irregular and so suspended, simoniacal in his ordination, or a notorious fornicator (by confession in court, sentence, or evidence of the fact). Avoiding other sinful priests privately, to shame them into penance and without contempt, is good. The opening argument is answered: every holy person is a priest for offering himself, not for confecting the body of Christ.",
+    "claims": [
+      "The Mass of a sinful priest may be heard unless he is irregular, simoniacal in his order, excommunicated or a notorious fornicator.",
+      "Every holy person is a priest for offering himself, not for consecrating Christ's body."
+    ],
+    "concepts": [
+      "unworthy ministers",
+      "notorious fornication",
+      "simony",
+      "suspension",
+      "priesthood of the holy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q40458-d1e142",
+        "khj78y-q40458-d1e247",
+        "khj78y-q40458-d1e685"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation-ancestors.schema.json",
+    "generated_at": "2026-12-23T09:15:54Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-ancestors-v1",
+    "source_commit": "372c865ce34fd305e4b4887ddf6367efd05256ab",
+    "generation_method": "hierarchical",
+    "scope": "Ancestor entries for Book IV d.13, the only distinction with interpreted items, for Book IV and for the whole work.",
+    "source_structure": "/scta-projectfiles/khj78y.xml",
+    "structure_commit": "fb833862807bf336ea197e65c462266e40d14772"
+  },
+  "khj78y-d1e779": {
+    "summary": "On who can consecrate the Eucharist, in four questions. The power to consecrate rests wholly on the priestly character: neither holiness nor the pope can give it to a non-priest, and neither sin, heresy nor papal prohibition removes it. Priests are bound to celebrate, and several can consecrate one host together. Heresy is a chosen and pertinacious departure from the faith of the universal or Roman Church.",
+    "claims": [
+      "Wicked, heretical and degraded priests truly consecrate, even against the pope's prohibition.",
+      "Masses are equal in the work done and in the Church's merit, but a good priest's is worth more by the merit of the one who offers.",
+      "A priest is bound by his priesthood to celebrate at least on the principal feasts.",
+      "Inner heresy makes a heretic before God but incurs no excommunication by the Church.",
+      "Priests who concelebrate consecrate together even if their words do not coincide."
+    ],
+    "concepts": [
+      "power of consecrating",
+      "sacramental character",
+      "value of the Mass",
+      "heresy",
+      "concelebration",
+      "papal power"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "khj78y-q40458",
+        "khj78y-q41129",
+        "khj78y-q42034",
+        "khj78y-q42707"
+      ]
+    }
+  },
+  "khj78y-d1e0052": {
+    "summary": "Partial summary of Book IV, resting on distinction 13 alone; it says nothing of the other distinctions. There Peter of Palude rests the consecration of the Eucharist wholly on the priestly character, which no sin, heresy or papal prohibition removes, treats the priest's duty to celebrate and the consecration of one host by several priests, and defines heresy as a pertinacious departure from the Church's faith.",
+    "claims": [
+      "Wicked, heretical and degraded priests truly consecrate, even against the pope's prohibition.",
+      "Masses are equal in the work done and in the Church's merit, but a good priest's is worth more by the merit of the one who offers.",
+      "A priest is bound by his priesthood to celebrate at least on the principal feasts.",
+      "Inner heresy makes a heretic before God but incurs no excommunication by the Church.",
+      "Priests who concelebrate consecrate together even if their words do not coincide."
+    ],
+    "concepts": [
+      "power of consecrating",
+      "sacramental character",
+      "value of the Mass",
+      "heresy",
+      "concelebration",
+      "papal power"
+    ],
+    "_metadata": {
+      "level": "book",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "khj78y-d1e779"
+      ],
+      "partial": true,
+      "coverage": "1 of 50 direct children have interpretations"
+    }
+  },
+  "khj78y": {
+    "summary": "Partial summary of Peter of Palude's commentary on the Sentences, resting only on Book IV d. 13, on the consecration of the Eucharist and on heresy; it doesn't describe the work as a whole. Palude holds that the power to consecrate rests wholly on the priestly character and can't be lost, that Masses are equal in the work done but differ by the merit of the one who offers, and that heresy is a pertinacious departure from the Church's faith.",
+    "claims": [
+      "Wicked, heretical and degraded priests truly consecrate, even against the pope's prohibition.",
+      "Masses are equal in the work done and in the Church's merit, but a good priest's is worth more by the merit of the one who offers.",
+      "A priest is bound by his priesthood to celebrate at least on the principal feasts.",
+      "Inner heresy makes a heretic before God but incurs no excommunication by the Church.",
+      "Priests who concelebrate consecrate together even if their words do not coincide."
+    ],
+    "concepts": [
+      "power of consecrating",
+      "sacramental character",
+      "value of the Mass",
+      "heresy",
+      "concelebration",
+      "papal power"
+    ],
+    "_metadata": {
+      "level": "work",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "khj78y-d1e0052"
+      ],
+      "partial": true,
+      "coverage": "1 of 1 direct children have interpretations"
+    }
+  }
+}

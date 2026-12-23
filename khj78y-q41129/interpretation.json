@@ -1,0 +1,636 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:47:00Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "372c865ce34fd305e4b4887ddf6367efd05256ab",
+    "generation_method": "hierarchical",
+    "source_file": "cod-s1552l_khj78y-q41129.xml"
+  },
+  "khj78y-q41129": {
+    "summary": "Palude holds that a priest is bound to celebrate because he is a priest, at least on the principal feasts, so that the grace of ordination is not received in vain. The rest of the question is a canonical handbook on how to celebrate: servers, hours, place, altar, chalice, vestments and lights. He repeatedly weighs the letter of the canons against custom, necessity, dispensation and the mendicants' privileges.",
+    "claims": [
+      "A priest is bound by his priesthood, even without a pastoral office, to celebrate at least on the principal feasts.",
+      "Approved or tolerated custom can set aside older canons on celebration.",
+      "Mass requires a consecrated stone altar, a consecrated chalice and blessed vestments, and even a bishop cannot dispense from the consecration of altar and chalice.",
+      "The mendicants may celebrate on a portable altar without the bishop's licence."
+    ],
+    "concepts": [
+      "obligation to celebrate",
+      "celebration of the Mass",
+      "custom",
+      "altar",
+      "sacred vessels",
+      "mendicant privileges"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "khj78y-q41129-d1e106",
+        "khj78y-q41129-d1e113",
+        "khj78y-q41129-d1e118",
+        "khj78y-q41129-d1e148",
+        "khj78y-q41129-d1e159",
+        "khj78y-q41129-d1e175",
+        "khj78y-q41129-d1e230",
+        "khj78y-q41129-d1e295",
+        "khj78y-q41129-d1e311",
+        "khj78y-q41129-d1e319",
+        "khj78y-q41129-d1e363",
+        "khj78y-q41129-d1e405",
+        "khj78y-q41129-d1e460",
+        "khj78y-q41129-d1e517",
+        "khj78y-q41129-d1e552",
+        "khj78y-q41129-d1e588",
+        "khj78y-q41129-d1e621",
+        "khj78y-q41129-d1e663",
+        "khj78y-q41129-d1e709",
+        "khj78y-q41129-d1e731",
+        "khj78y-q41129-d1e762",
+        "khj78y-q41129-d1e794",
+        "khj78y-q41129-d1e807",
+        "khj78y-q41129-d1e833",
+        "khj78y-q41129-d1e870",
+        "khj78y-q41129-d1e892",
+        "khj78y-q41129-d1e910",
+        "khj78y-q41129-d1e931",
+        "khj78y-q41129-d1e949",
+        "khj78y-q41129-d1e967",
+        "khj78y-q41129-d1e978",
+        "khj78y-q41129-d1e989"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e106": {
+    "summary": "Printed title of the question: whether a priest is bound to celebrate.",
+    "claims": [],
+    "concepts": [
+      "obligation to celebrate"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q41129-d1e113": {
+    "summary": "Printed marginal reference to parallels in Thomas Aquinas, Summa theologiae III, questions 82 and 83.",
+    "claims": [],
+    "concepts": [
+      "Thomas Aquinas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q41129-d1e118": {
+    "summary": "Opens the question whether a priest is bound to celebrate, with an argument that he is not: a necessary sacrament can be given without its solemnities when these are lacking, as baptism can, but Mass may never be celebrated without vessels, vestments and the like, so it is not necessary.",
+    "claims": [],
+    "concepts": [
+      "obligation to celebrate",
+      "necessity of sacraments",
+      "solemnity of the Mass"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q41129-d1e148": {
+    "summary": "Argument to the contrary: lay people and priests are sometimes obliged to hear Mass, which is impossible unless priests say it, so priests are sometimes bound to celebrate.",
+    "claims": [],
+    "concepts": [
+      "obligation to celebrate",
+      "hearing Mass"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e118"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e159": {
+    "summary": "Divides the reply into seven points on the celebration of Mass: ministers, time, place, altar, chalice, vestments and light.",
+    "claims": [],
+    "concepts": [
+      "division of the question",
+      "celebration of the Mass"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q41129-d1e175": {
+    "summary": "First conclusion on ministers: a priest is bound to celebrate simply because he is a priest, whereas he is bound to hear confessions or baptize only by a cure or office. The ground is that he must not receive God's grace in vain, though Palude admits that this is not a demonstration, since someone in minor orders may marry without mortal sin and leave his grace unused. With Thomas he sets the measure at the chief feasts on which the faithful communicate, and holds that a priest who celebrates less than three times or so a year sins.",
+    "claims": [
+      "A priest is bound to celebrate by reason of the priesthood itself, not only by pastoral office.",
+      "A priest sins if he does not celebrate at least on the principal feasts when the faithful communicate."
+    ],
+    "concepts": [
+      "obligation to celebrate",
+      "priesthood",
+      "use of grace",
+      "principal feasts",
+      "Thomas Aquinas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e159"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e230": {
+    "summary": "Second conclusion, on assistants: the old rule asks for at least two, since the priest greets the people in the plural, but one suffices in necessity and now by common custom, which has set the older canons aside. The server must be a man; women may not prepare the matter or approach the altar as servers, but if no man is present they may answer from a distance in the choir.",
+    "claims": [
+      "By common custom a single assistant suffices at Mass.",
+      "A woman may not serve at the altar, but may give the responses from a distance if no man is present."
+    ],
+    "concepts": [
+      "Mass server",
+      "custom",
+      "women",
+      "canon law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e159"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e295": {
+    "summary": "Third conclusion: several priests may celebrate together and consecrate the same host, and this is lawful where it is the custom. How this happens is put off to the fourth question of the distinction.",
+    "claims": [
+      "Several priests can lawfully consecrate the same host where this is the custom."
+    ],
+    "concepts": [
+      "concelebration",
+      "custom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q41129-d1e311": {
+    "summary": "Announces three conclusions on the second point, the time of celebration.",
+    "claims": [],
+    "concepts": [
+      "time of celebration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e159"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e319": {
+    "summary": "First conclusion on time: Mass is said by day, not by night, because it belongs to the time of grace, which day signifies. It should be said daily in collegiate churches as a perpetual sacrifice of the spotless Lamb, except on Good Friday, when nothing is consecrated and the priest receives the body but not the blood. Night Masses are allowed at Christmas and, in some churches, at the Easter vigil.",
+    "claims": [
+      "Mass should be celebrated by day, since day signifies the time of grace.",
+      "Mass should be celebrated daily in collegiate churches as a perpetual sacrifice, except on Good Friday."
+    ],
+    "concepts": [
+      "time of celebration",
+      "daily Mass",
+      "perpetual sacrifice",
+      "Good Friday"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e311"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e363": {
+    "summary": "Second conclusion: private Masses may be said from dawn until sext or none, and solemn Mass at terce, sext or none according to the day; the hours are matched to moments of the Passion and to Pentecost. A priest should first have said matins and prime, except at the first Christmas Mass or where a custom known to papal legates and not condemned allows otherwise.",
+    "claims": [
+      "Non-solemn Masses may be celebrated from dawn until sext or none.",
+      "A priest should say matins before celebrating, unless custom excuses him."
+    ],
+    "concepts": [
+      "time of celebration",
+      "canonical hours",
+      "Passion of Christ",
+      "custom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e311"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e405": {
+    "summary": "Third conclusion, on dispensation and error about time: cardinals, travelling bishops, and a priest who must give viaticum may celebrate before day, and a priest who mistakes the hour in good faith is excused. Palude separates three ways of counting a day: the artificial day for Mass, the natural day from midnight for the fast, and twenty-four hours from the event for abstaining after a pollution.",
+    "claims": [
+      "A priest who in good faith mistakes the hour is excused for celebrating slightly too early or too late.",
+      "The eucharistic fast is counted from midnight, but abstinence after pollution lasts twenty-four hours from the event."
+    ],
+    "concepts": [
+      "dispensation",
+      "eucharistic fast",
+      "nocturnal pollution",
+      "time of celebration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e363"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e460": {
+    "summary": "First conclusion on place: Mass may be said only in a consecrated church, unless the bishop permits otherwise or necessity requires it, for example when churches are destroyed or an army is in danger of death; in such need the pope's law itself gives permission. Celebrating on a ship is never allowed, for fear of spilling the blood, and private rooms and chapels need the bishop's leave.",
+    "claims": [
+      "Mass may be celebrated outside a consecrated church only with the bishop's leave or in necessity.",
+      "No necessity permits celebration on a ship where spilling of the blood is probably to be feared."
+    ],
+    "concepts": [
+      "place of celebration",
+      "necessity",
+      "episcopal licence",
+      "spilling of the blood"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e159"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e517": {
+    "summary": "Adds the privilege of the Dominicans and Franciscans to celebrate anywhere on a portable altar without the bishop's leave, since a privilege that still required it would have no effect. Palude notes that the same reasoning would free their privilege of hearing confessions from the consent of parish priests and diocesans. Exempt religious otherwise need the bishop's licence to build oratories.",
+    "claims": [
+      "The mendicants' privilege of the portable altar holds without the bishop's licence, or it would have no effect.",
+      "By the same reasoning a privilege to hear confessions does not need the consent of parish priests or diocesans."
+    ],
+    "concepts": [
+      "mendicant privileges",
+      "portable altar",
+      "exemption",
+      "hearing confessions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e460"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e552": {
+    "summary": "Second conclusion: a consecrated church destroyed by fire or ruin must be reconsecrated before Mass is said there, if its principal parts such as the walls do not remain, or if its altar slab has been moved or badly broken. If only the altar is destroyed, it alone is reconsecrated. The consecration of a church can take place on any day but Good Friday.",
+    "claims": [
+      "A church whose principal parts are destroyed must be consecrated again before Mass is celebrated in it.",
+      "If only the altar is destroyed, only the altar needs consecration."
+    ],
+    "concepts": [
+      "consecration of churches",
+      "place of celebration",
+      "altar"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e460"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e588": {
+    "summary": "Third conclusion: Mass may not be said in an interdicted church, or in a polluted one before it is reconciled, whether or not it had been consecrated; many wrongly leave churches unconsecrated in order to avoid reconciliations after brawls and bloodshed. Of all these unlawful celebrations only the one knowingly done in an interdicted church brings irregularity, as only that is stated in law.",
+    "claims": [
+      "A polluted church must be reconciled before Mass is said there, even if it was never consecrated.",
+      "Irregularity is incurred only by knowingly celebrating in an interdicted church."
+    ],
+    "concepts": [
+      "interdict",
+      "reconciliation of churches",
+      "irregularity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e460"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e621": {
+    "summary": "First conclusion on the altar: it must be of stone, as Christ's tomb was; before Pope Sylvester altars were of wood so that they could be carried in times of persecution. A portable altar must also be of stone, though its frame may be of wood, and the priest must hold bread and chalice over the stone itself when he consecrates.",
+    "claims": [
+      "The altar on which consecration takes place must be of stone.",
+      "The celebrant must keep host and chalice over the stone itself, not its frame."
+    ],
+    "concepts": [
+      "altar",
+      "portable altar",
+      "Pope Sylvester",
+      "tomb of Christ"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e159"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e663": {
+    "summary": "Second conclusion: a fixed altar whose slab has been wholly moved or broken right through must be reconsecrated, and so must a portable altar taken from its frame or badly broken; loosened cement alone does not matter. Destruction of the altar does not undo the consecration of the church, nor, it seems, the reverse. The altar's consecration appears the more important, since a bishop can permit Mass in an unconsecrated church but not on an unconsecrated altar.",
+    "claims": [
+      "An altar whose slab is wholly moved or broken through must be reconsecrated.",
+      "The consecration of the altar is weightier than that of the church, since the bishop cannot dispense from it."
+    ],
+    "concepts": [
+      "altar",
+      "reconsecration",
+      "episcopal dispensation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e552",
+        "khj78y-q41129-d1e621"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e709": {
+    "summary": "Third conclusion: when a bishop has said Mass at an altar, no lower priest should celebrate there that day, unless the bishop fails to finish, necessity requires it, or the bishop himself permits it, since he may waive a rule made in his favour.",
+    "claims": [
+      "No lower priest should celebrate on the same day at an altar where a bishop has celebrated, except in need or by his leave."
+    ],
+    "concepts": [
+      "altar",
+      "episcopal dignity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e621"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e731": {
+    "summary": "First conclusion on the chalice: though once made of wood or glass, it must now be of gold, silver or at least tin. Copper alloys corrode and cause vomiting, wood is porous, glass is fragile and stone unsuitable; the canons do not expressly forbid some of these, but naming the allowed metals seems to exclude every other material.",
+    "claims": [
+      "The chalice must be of gold, silver or at least tin."
+    ],
+    "concepts": [
+      "chalice",
+      "sacred vessels",
+      "canon law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e159"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e762": {
+    "summary": "Second conclusion: chalice and paten must be consecrated with chrism, and not even a bishop can dispense from this, as Pope Sylvester ordained it. A chalice melted down and remade, or one whose cup is wholly separated from its foot, must be consecrated again, but a small repair that leaves its main form intact does not require it.",
+    "claims": [
+      "The chalice must be consecrated with chrism, and no bishop can dispense from this.",
+      "A chalice keeps its consecration after small repairs but loses it when its principal form is destroyed."
+    ],
+    "concepts": [
+      "chalice",
+      "reconsecration",
+      "chrism",
+      "Pope Sylvester"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e663",
+        "khj78y-q41129-d1e731"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e794": {
+    "summary": "Third conclusion: at solemn Mass priests should not take the chalice themselves but receive it from the deacon; this is a counsel of propriety, not a binding precept.",
+    "claims": [
+      "That the deacon should hand the chalice to the priest is a counsel of propriety, not a precept."
+    ],
+    "concepts": [
+      "chalice",
+      "diaconate"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e731"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e807": {
+    "summary": "First conclusion on cloths and vestments: the altar cloths, at least two, and the corporal must be of plain linen, not silk or dyed cloth. Linen matters for what it signifies, since Christ was buried in linen, and as flax is beaten until it is white, so his body came through the Passion to immortality.",
+    "claims": [
+      "Altar cloths and corporal must be of plain linen, which signifies Christ's burial and his passage through suffering to immortality."
+    ],
+    "concepts": [
+      "altar linen",
+      "corporal",
+      "signification",
+      "Passion of Christ"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e159"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e833": {
+    "summary": "Second conclusion: Mass must not be said without blessed vestments, namely maniple, stole, alb, amice, cincture and chasuble. This seems to bind by precept, unlike the unblessed shirt. Since all are blessed with one blessing, one may be made into another, and each side of a double chasuble is blessed, so that it can be turned to black for the dead.",
+    "claims": [
+      "Celebrating in the six blessed vestments is a matter of precept."
+    ],
+    "concepts": [
+      "vestments",
+      "blessing",
+      "Mass for the dead"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e159"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e870": {
+    "summary": "Third conclusion, on repaired vestments: if so large a part is lost that the garment could not have been blessed or used without it, it ceases to be blessed, and a new part does not become blessed by being added; if only a small part is lost, it can still be used.",
+    "claims": [
+      "A vestment that loses a principal part ceases to be blessed, and adding new cloth does not restore the blessing."
+    ],
+    "concepts": [
+      "vestments",
+      "blessing"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e833"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e892": {
+    "summary": "Objection from a gloss on the decretals: as unconsecrated oil may be mixed with consecrated oil, so unblessed thread and cloth may be added to blessed vestments without a new consecration, whatever the size of the repair.",
+    "claims": [],
+    "concepts": [
+      "vestments",
+      "consecrated oil",
+      "blessing"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e870"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e910": {
+    "summary": "First reply to the gloss: the cases differ. Liquids added to one another become one continuous thing, so a smaller added amount is wholly consecrated, while cloth sewn to cloth is one only by being tied together.",
+    "claims": [
+      "Added liquid becomes one with consecrated liquid, but cloth added to cloth is united only by attachment."
+    ],
+    "concepts": [
+      "consecrated oil",
+      "holy water",
+      "unity by continuity",
+      "vestments"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e892"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e931": {
+    "summary": "Second reply: the damaged garment had already ceased to be blessed, so adding cloth cannot bless it again without words. But if the new piece is sewn on before the old one is removed, the garment never loses its blessing and remains one, as a ship renewed plank by plank is said to be one.",
+    "claims": [
+      "If new cloth is sewn on before the worn part is removed, the vestment never loses its blessing.",
+      "Such a garment keeps its unity as a ship does when its planks are renewed."
+    ],
+    "concepts": [
+      "identity over time",
+      "ship renewed by planks",
+      "vestments",
+      "blessing"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e892",
+        "khj78y-q41129-d1e910"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e949": {
+    "summary": "Fourth conclusion: oratories, vessels, vestments and altar cloths must be kept clean, since dirt that would be disgraceful in secular things is absurd in divine ones.",
+    "claims": [
+      "Everything used at the altar must be kept clean."
+    ],
+    "concepts": [
+      "cleanliness",
+      "reverence for the eucharist"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e159"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e967": {
+    "summary": "First conclusion on light: the eucharist is to be carried to the sick reverently before the breast, with a light always going ahead, since it is the splendour of eternal light.",
+    "claims": [
+      "The eucharist must be carried to the sick with a light going before it."
+    ],
+    "concepts": [
+      "liturgical light",
+      "viaticum",
+      "reverence for the eucharist"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e159"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e978": {
+    "summary": "Second conclusion: Mass must never be celebrated without a light; a priest who celebrated without fire was deposed.",
+    "claims": [
+      "Mass must never be celebrated without a light."
+    ],
+    "concepts": [
+      "liturgical light",
+      "celebration of the Mass"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e967"
+      ]
+    }
+  },
+  "khj78y-q41129-d1e989": {
+    "summary": "Third conclusion: the eucharist must be reserved in a decent, clean and firmly locked place, and also with a lamp or candle. The law does not state the last point as expressly, but it follows by parity with consecrating and carrying the sacrament. Palude closes by saying that the opposing argument has been solved.",
+    "claims": [
+      "The reserved eucharist must be kept locked in a clean place, with a light burning."
+    ],
+    "concepts": [
+      "reservation of the eucharist",
+      "liturgical light",
+      "reverence for the eucharist"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q41129-d1e118",
+        "khj78y-q41129-d1e967",
+        "khj78y-q41129-d1e978"
+      ]
+    }
+  }
+}

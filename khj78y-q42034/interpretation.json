@@ -1,0 +1,605 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:48:33Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "372c865ce34fd305e4b4887ddf6367efd05256ab",
+    "generation_method": "hierarchical",
+    "source_file": "cod-s1552l_khj78y-q42034.xml"
+  },
+  "khj78y-q42034": {
+    "summary": "Palude defines the heretic as one who by choice and with pertinacity departs from the faith on an article that he must know explicitly or that the universal or Roman church has declared. He then sets out the legal treatment of heretics, their supporters and the relapsed, who are handed to the secular power but not refused the sacraments if they repent. Schismatics, apostates, Jews and Saracens are distinguished from heretics: Jews are to be left in peace with their rites and not forced to convert, while he thinks the toleration of Saracen rites unreasonable.",
+    "claims": [
+      "Heresy requires choice and pertinacity against the faith of the universal or Roman church; simple ignorance is not heresy.",
+      "Inner heresy makes one a heretic before God but does not incur the church's excommunication.",
+      "Unrepentant and relapsed heretics are to be handed to the secular power, but the penitent relapsed must not be refused penance and the eucharist.",
+      "To hold that the pope is not to be obeyed is heresy rather than schism.",
+      "Jews must not be molested or forced into the faith."
+    ],
+    "concepts": [
+      "definition of heresy",
+      "pertinacity",
+      "punishment of heretics",
+      "schism",
+      "apostasy",
+      "toleration"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "khj78y-q42034-d1e106",
+        "khj78y-q42034-d1e113",
+        "khj78y-q42034-d1e118",
+        "khj78y-q42034-d1e139",
+        "khj78y-q42034-d1e159",
+        "khj78y-q42034-d1e172",
+        "khj78y-q42034-d1e205",
+        "khj78y-q42034-d1e221",
+        "khj78y-q42034-d1e258",
+        "khj78y-q42034-d1e277",
+        "khj78y-q42034-d1e295",
+        "khj78y-q42034-d1e326",
+        "khj78y-q42034-d1e352",
+        "khj78y-q42034-d1e363",
+        "khj78y-q42034-d1e370",
+        "khj78y-q42034-d1e380",
+        "khj78y-q42034-d1e398",
+        "khj78y-q42034-d1e424",
+        "khj78y-q42034-d1e448",
+        "khj78y-q42034-d1e470",
+        "khj78y-q42034-d1e481",
+        "khj78y-q42034-d1e515",
+        "khj78y-q42034-d1e546",
+        "khj78y-q42034-d1e570",
+        "khj78y-q42034-d1e594",
+        "khj78y-q42034-d1e653",
+        "khj78y-q42034-d1e710",
+        "khj78y-q42034-d1e744",
+        "khj78y-q42034-d1e764"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e106": {
+    "summary": "Printed title of the question: on the extermination of heretics.",
+    "claims": [],
+    "concepts": [
+      "heretics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q42034-d1e113": {
+    "summary": "Printed marginal reference to a parallel in Thomas Aquinas, Summa theologiae II-II, question 11 article 3 (printed 'II').",
+    "claims": [],
+    "concepts": [
+      "Thomas Aquinas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q42034-d1e118": {
+    "summary": "Opens the question whether heretics are to be exterminated, with an argument that they are not: heretics stand to the New Testament as Jews to the Old and Saracens to both, and since Jews must not be killed ('Slay them not') and Saracens are tolerated with their rites in many Christian kingdoms, heretics should not be either.",
+    "claims": [],
+    "concepts": [
+      "heretics",
+      "toleration",
+      "Jews",
+      "Saracens"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q42034-d1e139": {
+    "summary": "Argument to the contrary: every heretic is a schismatic and an apostate from the faith; schismatics are to be cut off like fruitless branches, and apostates are punished by death under the laws, so heretics are too.",
+    "claims": [],
+    "concepts": [
+      "heretics",
+      "schismatics",
+      "apostasy",
+      "capital punishment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e118"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e159": {
+    "summary": "Divides the reply into five points: heretics, schismatics, apostates, Jews and Saracens.",
+    "claims": [],
+    "concepts": [
+      "division of the question",
+      "heretics",
+      "unbelievers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q42034-d1e172": {
+    "summary": "First conclusion on heretics, a definition. Heresy is a sect or division, named from choice: a heretic is one who by choice and with pertinacity, not from simple ignorance, separates himself from the catholic faith on any article that he is bound to know explicitly or that the church has declared. The church meant is the universal or Roman one, as no particular church judges the faith for all; so contradicting one bishop's articles may bring excommunication but is not heresy.",
+    "claims": [
+      "A heretic is one who by choice and pertinaciously departs from the faith in an article he must know explicitly or that the church has declared.",
+      "Simple ignorance does not make a heretic.",
+      "Only the universal or Roman church can judge the faith universally, so contradicting one bishop's articles is not heresy."
+    ],
+    "concepts": [
+      "definition of heresy",
+      "pertinacity",
+      "choice",
+      "authority of the Roman church",
+      "articles of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e159"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e205": {
+    "summary": "Second conclusion: some are heretics by legal interpretation, namely those who remain excommunicated for a year for contumacy or for favouring heresy, and those under probable suspicion who do not clear themselves within the year.",
+    "claims": [
+      "One who stays excommunicated for a year in a matter of heresy is treated in law as a heretic."
+    ],
+    "concepts": [
+      "presumed heresy",
+      "excommunication",
+      "contumacy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e172"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e221": {
+    "summary": "Third conclusion, on punishment: one manifestly caught in heresy who does not at once make satisfaction is handed over to secular justice, a cleric after being degraded, so that the diseased sheep does not infect the flock. Being caught means by evidence of the fact, by lawful proof, or by free confession before a judge; a confession extorted by torture or fear of it gives only suspicion, not full proof. Palude adds that the rule of perpetual avoidance or confinement of the penitent, whose wording here is doubtful, applies to the relapsed.",
+    "claims": [
+      "A manifest heretic who does not promptly make satisfaction is to be handed over to the secular power.",
+      "A confession extorted by torture or the fear of it gives rise to suspicion but not to full proof."
+    ],
+    "concepts": [
+      "punishment of heretics",
+      "secular arm",
+      "torture",
+      "confession in court",
+      "degradation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e172"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e258": {
+    "summary": "Fourth conclusion: relapsed heretics are handed over to secular justice at once and without a hearing, clerics after degradation. If they repent, though, they are not to be refused penance and the eucharist, because the church does not close her bosom to one who returns.",
+    "claims": [
+      "Relapsed heretics are to be handed to secular justice without a hearing.",
+      "Relapsed heretics who repent must not be refused penance and the eucharist."
+    ],
+    "concepts": [
+      "relapsed heretics",
+      "secular arm",
+      "penance",
+      "eucharist"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e221"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e277": {
+    "summary": "Fifth conclusion: the relapsed are those who fall back into the same or any other heresy after abjuring it and being solemnly reconciled to the church. One who falls again after a private penance only is not relapsed in the external court.",
+    "claims": [
+      "Relapse in the legal sense presupposes public abjuration and solemn reconciliation."
+    ],
+    "concepts": [
+      "relapsed heretics",
+      "abjuration",
+      "external forum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e258"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e295": {
+    "summary": "Sixth conclusion: some are relapsed by interpretation, namely those who after abjuring show favour to heretics, even in words, for instance by withdrawing what they had confessed about themselves or another. A decretal in which the pope declined to condemn on such presumptions seems to tell against this; Palude replies that the case came before abjuration, or belonged to the old law, whereas the new law treats such a person as relapsed by legal fiction.",
+    "claims": [
+      "One who favours heretics after abjuring heresy counts in law as relapsed."
+    ],
+    "concepts": [
+      "relapsed heretics",
+      "favouring heretics",
+      "presumption",
+      "legal fiction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e277"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e326": {
+    "summary": "Seventh conclusion, beginning a list of those linked to heretics. 'Believers' adhere explicitly to no heresy but think that heretics are good people with a good faith; they are the counterpart of simple Catholics without explicit faith. Palude's example is a captive who said that he wished to die in the faith of a certain Guillelmus, a 'perfect' heretic: he had their unbelief implicitly, not explicitly.",
+    "claims": [
+      "A 'believer' in heretics can share their unbelief implicitly, as simple Catholics hold the faith implicitly."
+    ],
+    "concepts": [
+      "believers in heretics",
+      "implicit faith",
+      "perfect heretics",
+      "simple believers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e172"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e352": {
+    "summary": "Continues the list: defenders are those who defend the person of a heretic, such as advocates, notaries who draw up documents, and those who help in the case.",
+    "claims": [
+      "Those who give legal help to a heretic's person count as defenders of heretics."
+    ],
+    "concepts": [
+      "defenders of heretics",
+      "canon law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e326"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e363": {
+    "summary": "Continues the list: one who defends not the person but the heresy itself is a heresiarch.",
+    "claims": [
+      "One who defends the heresy itself, not the person, is a heresiarch."
+    ],
+    "concepts": [
+      "heresiarch",
+      "defenders of heretics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e352"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e370": {
+    "summary": "Continues the list: receivers are those who take heretics into their house or land, once or often, publicly or privately.",
+    "claims": [
+      "Anyone who shelters heretics, even once and privately, is a receiver."
+    ],
+    "concepts": [
+      "receivers of heretics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e326"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e380": {
+    "summary": "Ends the list with supporters ('fautores'), who favour heretics by deed, as in sending food; by word, as in calling them good people wronged by the inquisitors; or by omission, when those in power do not help the inquisitors as they should.",
+    "claims": [
+      "Heretics can be favoured by deed, by word, or by an official's failure to help the inquisitors."
+    ],
+    "concepts": [
+      "favouring heretics",
+      "inquisitors",
+      "sin of omission"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e326"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e398": {
+    "summary": "Eighth conclusion: all these people are excommunicated by the very fact, like heretics, but only if they show their fault by some outward act, public or secret. A person can be fully a heretic before God by an inner act alone without being excommunicated by the church, which judges what appears outwardly. An official who omits his duty incurs the penalty even without an outward act.",
+    "claims": [
+      "Purely inner heresy makes one a heretic before God but does not incur the church's excommunication.",
+      "An outward act, even a secret one, incurs the penalty set by law."
+    ],
+    "concepts": [
+      "excommunication",
+      "inner heresy",
+      "external forum",
+      "sin of omission"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e172",
+        "khj78y-q42034-d1e380"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e424": {
+    "summary": "Ninth conclusion: the goods of heretics are confiscated and their children disinherited, but the seizure waits until the church has condemned them by sentence. Descendants of those who die in heresy are barred from church benefices, to the second generation in the male line and the first in the female, and benefices granted at heretics' request are void.",
+    "claims": [
+      "Heretics' goods are confiscated, but only after a sentence of the church.",
+      "Descendants of those who die in heresy are barred from ecclesiastical benefices."
+    ],
+    "concepts": [
+      "confiscation",
+      "punishment of heretics",
+      "benefices"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e221"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e448": {
+    "summary": "First conclusion on schismatics: a schismatic in the proper sense divides himself from the unity of the whole church or withdraws wholly from obedience to the Roman church. Disobedience on one point is not yet schism, but one who says and thinks that the pope is not to be obeyed is regarded as a heretic rather than a schismatic.",
+    "claims": [
+      "Schism is complete withdrawal from the unity of the church or from obedience to Rome, not disobedience on a single point.",
+      "To hold that the pope is not to be obeyed is heresy rather than schism."
+    ],
+    "concepts": [
+      "schism",
+      "obedience to the pope",
+      "unity of the church",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e159"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e470": {
+    "summary": "Second conclusion: the penalty of schismatics is excommunication, suspension of those whom they ordain, annulment of the property they alienate, and the like.",
+    "claims": [
+      "Schismatics are excommunicated, and those ordained by them are suspended."
+    ],
+    "concepts": [
+      "schism",
+      "excommunication",
+      "suspension"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e448"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e481": {
+    "summary": "First conclusion on apostates: apostasy is from the faith, from the clergy or from a monastery. Every apostate from the faith is a heretic, but a heretic is an apostate only in a qualified sense, because the apostate abandons Christ's law entirely and becomes a Jew, Saracen or pagan, and so deserves the heretic's penalty and more. Those who deny the faith in words only, under torture, sin mortally by blasphemy, as do those who under torture falsely accuse others or themselves.",
+    "claims": [
+      "Every apostate from the faith is a heretic, but a heretic is an apostate only in a qualified sense.",
+      "To deny the faith in words alone from fear of torture is a mortal sin.",
+      "To accuse others or oneself falsely under torture is also a sin."
+    ],
+    "concepts": [
+      "apostasy",
+      "heresy",
+      "torture",
+      "denial of the faith",
+      "lying"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e139",
+        "khj78y-q42034-d1e159"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e515": {
+    "summary": "Second conclusion: apostasy from the clergy can be without sin. A cleric loses his clerical privilege by an act incompatible with his state, such as bigamy, by refusing in court to live as a cleric, by living as a layman after three warnings, or by acting in everything as a layman.",
+    "claims": [
+      "Leaving the clerical state can be without sin, but certain acts strip a cleric of all clerical privilege."
+    ],
+    "concepts": [
+      "apostasy",
+      "clerical privilege",
+      "bigamy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e481"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e546": {
+    "summary": "Third conclusion: those who leave a religious order and its habit are excommunicated by the very fact, and must be sought out and taken back unless their crime would justify expulsion. Those brought back by force are imprisoned, like runaway slaves under the law, but not those who return freely; goods acquired meanwhile belong to the monastery.",
+    "claims": [
+      "Religious who abandon the habit are automatically excommunicated and must be sought out and received back.",
+      "Goods acquired in apostasy belong to the monastery."
+    ],
+    "concepts": [
+      "apostasy",
+      "religious life",
+      "excommunication"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e481"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e570": {
+    "summary": "First conclusion on Jews, reporting canon law: Jews may not have Christian slaves, or Christian servants or nurses in the house, though they may have tenants and labourers in the field. They may hold no office over Christians, and Christians may not live or eat with them or take medicine from them. The decretal's hostile comparisons are repeated as the reason.",
+    "claims": [
+      "Jews may not hold Christian slaves or household servants, nor any office over Christians.",
+      "Christians may not live or eat with Jews or take medicines from them."
+    ],
+    "concepts": [
+      "Jews",
+      "canon law",
+      "social separation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e159"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e594": {
+    "summary": "Second conclusion: Jews may not be molested in their persons, goods or graves except justly and by public authority, and may keep their old synagogues and their rites. Lords may take their justly acquired goods, as they may a slave's, if they leave them food and clothing. Goods gained by usury may and should be taken from them, not for the lord's profit but for restitution, for pious uses or, with the bishop's leave, for the defence of the realm; otherwise Palude sees no excuse for levies on Jews who own nothing but usury.",
+    "claims": [
+      "Jews must not be molested and may keep their existing synagogues and rites.",
+      "Usurious gains may be taken from Jews only for restitution or pious and common uses, not for the ruler's profit.",
+      "Levies on Jews who own only usurious gains are otherwise inexcusable."
+    ],
+    "concepts": [
+      "Jews",
+      "toleration",
+      "usury",
+      "restitution",
+      "servitude of the Jews"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e570"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e653": {
+    "summary": "Third conclusion: Jews neither should nor can be forced to convert, but those brought to the faith by fear must be made to keep it, and if they fall away they count as lapsed, not relapsed, heretics. A young child goes to the converted parent, whether father or mother. Converts should not be despised or, as some say, stripped of their goods, except to restore usury; Palude then weighs how far a lord keeps his rights, and thinks that baptism does not free them from servitude to a Christian, though it does from servitude to a Jew.",
+    "claims": [
+      "Jews must not be forced to accept the faith, but those who accepted it out of fear must be made to keep it.",
+      "Converts should not be despised or despoiled, except to restore usurious gains.",
+      "Baptism does not seem to free a converted Jew from servitude to a Christian lord."
+    ],
+    "concepts": [
+      "conversion of the Jews",
+      "forced baptism",
+      "apostasy",
+      "servitude of the Jews",
+      "usury"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e481",
+        "khj78y-q42034-d1e594"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e710": {
+    "summary": "First conclusion on Saracens: Christians may have no dealings with them, except preachers who hope to convert them and those who go to ransom captives. All other commerce in time of war brings excommunication, and so does supplying arms at any time; the offenders become slaves of whoever captures them and are absolved only if they give double to the aid of the Holy Land.",
+    "claims": [
+      "Dealing with Saracens is lawful only for preaching or ransoming captives.",
+      "Those who supply arms to Saracens at any time are excommunicated."
+    ],
+    "concepts": [
+      "Saracens",
+      "commerce with unbelievers",
+      "excommunication",
+      "ransom of captives"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e159"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e744": {
+    "summary": "Second conclusion: Saracens, like Jews, may not rule over Christians and must dress distinctively. In answer to the opening argument Palude grants that their rites are tolerated in Aragon and Navarre but finds it unreasonable, since he holds that they are idolaters, whereas Jews worship the true God and so are better tolerated.",
+    "claims": [
+      "Saracens may not rule over Christians and must be distinguished by dress.",
+      "The toleration of Saracen rites does not seem reasonable, whereas Jews, who worship the true God, are better tolerated."
+    ],
+    "concepts": [
+      "Saracens",
+      "toleration",
+      "idolatry",
+      "Jews"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e118",
+        "khj78y-q42034-d1e570"
+      ]
+    }
+  },
+  "khj78y-q42034-d1e764": {
+    "summary": "Third conclusion: Saracens who try to take from Christians the land consecrated by Christ's blood are justly driven out and killed in a just war, whatever is to be said of other Saracens. Jews are preserved for the memory of Christ and for the sake of the remnant of Israel. The opening argument is thereby said to be solved.",
+    "claims": [
+      "War against those who try to take the Holy Land from Christians is just.",
+      "Jews are to be preserved for the memory of Christ and the remnant of Israel."
+    ],
+    "concepts": [
+      "just war",
+      "Holy Land",
+      "Saracens",
+      "Jews",
+      "remnant of Israel"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42034-d1e118",
+        "khj78y-q42034-d1e744"
+      ]
+    }
+  }
+}

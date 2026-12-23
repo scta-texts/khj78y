@@ -1,0 +1,602 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:48:33Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "372c865ce34fd305e4b4887ddf6367efd05256ab",
+    "generation_method": "hierarchical",
+    "source_file": "cod-s1552l_khj78y-q42707.xml"
+  },
+  "khj78y-q42707": {
+    "summary": "Palude asks whether several priests can consecrate one host, first each a part, then all the whole. On parts he argues that God can convert the substance of bread as it stands under one part of its quantity and not another, and supports the view that a part can be marked out by intellect alone. On the whole he defends Innocent III and Thomas against critics who require simultaneous speech: concelebrants consecrate together at the instant all intend, because God's will is the principal cause and approved custom shows that will.",
+    "claims": [
+      "Substance can be converted under one part of its quantity while remaining under another, without strictly being divided.",
+      "Several priests can consecrate the same host in one single consecration.",
+      "Concelebrants need not finish the words at the same moment, because God can ordain that all take effect together.",
+      "Several sufficient causes can each produce the whole of one effect."
+    ],
+    "concepts": [
+      "concelebration",
+      "intention of the minister",
+      "substance and quantity",
+      "sacramental causality",
+      "custom",
+      "Innocent III"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "khj78y-q42707-d1e106",
+        "khj78y-q42707-d1e113",
+        "khj78y-q42707-d1e118",
+        "khj78y-q42707-d1e141",
+        "khj78y-q42707-d1e152",
+        "khj78y-q42707-d1e189",
+        "khj78y-q42707-d1e254",
+        "khj78y-q42707-d1e278",
+        "khj78y-q42707-d1e300",
+        "khj78y-q42707-d1e323",
+        "khj78y-q42707-d1e349",
+        "khj78y-q42707-d1e404",
+        "khj78y-q42707-d1e461",
+        "khj78y-q42707-d1e518",
+        "khj78y-q42707-d1e564",
+        "khj78y-q42707-d1e604",
+        "khj78y-q42707-d1e637",
+        "khj78y-q42707-d1e666",
+        "khj78y-q42707-d1e703",
+        "khj78y-q42707-d1e736",
+        "khj78y-q42707-d1e769",
+        "khj78y-q42707-d1e786",
+        "khj78y-q42707-d1e873",
+        "khj78y-q42707-d1e925",
+        "khj78y-q42707-d1e947",
+        "khj78y-q42707-d1e971",
+        "khj78y-q42707-d1e978",
+        "khj78y-q42707-d1e1001",
+        "khj78y-q42707-d1e1019"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e106": {
+    "summary": "Printed title of the question: on the possibility of consecration by several priests.",
+    "claims": [],
+    "concepts": [
+      "concelebration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q42707-d1e113": {
+    "summary": "Printed marginal reference to a parallel in Thomas Aquinas, Summa theologiae III; the question number is garbled ('8z', probably 82).",
+    "claims": [],
+    "concepts": [
+      "Thomas Aquinas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q42707-d1e118": {
+    "summary": "Opens the question whether several priests can consecrate the same host, with an argument that they cannot: one movable thing cannot undergo several motions of the same kind at once, yet one host would then be consecrated by several consecrations.",
+    "claims": [],
+    "concepts": [
+      "concelebration",
+      "eucharistic consecration",
+      "unity of motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "khj78y-q42707-d1e141": {
+    "summary": "Argument to the contrary: several agents can act on one patient no less than one agent on several, and one priest consecrates many hosts, as parish priests do at Easter.",
+    "claims": [],
+    "concepts": [
+      "concelebration",
+      "agent and patient"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e118"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e152": {
+    "summary": "Divides the reply into whether several priests can each consecrate a part of one host and whether they can together consecrate the whole. On the first it reports three opinions, beginning with one that denies it altogether: substance has parts only through quantity, and what is converted is the substance, not the quantity; and one thing becomes many only by division of quantity, which does not occur here, so that the one substance of bread cannot receive two consecrations.",
+    "claims": [],
+    "concepts": [
+      "partial consecration",
+      "substance and quantity",
+      "transubstantiation",
+      "division of the question"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e118"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e189": {
+    "summary": "Argues against the first opinion: division needs quantity at its starting point but not at its end point. God, who can reach substance directly, can convert it as it stands under this part of the quantity and not under that, not by dividing parts, which substance does not have, but by multiplying it. It would be a contradiction to call the substance itself 'partitioned' while its quantity is untouched.",
+    "claims": [
+      "God can convert the substance of bread as it stands under one part of its quantity and not under another.",
+      "Such a conversion multiplies the substance but does not strictly divide it into parts."
+    ],
+    "concepts": [
+      "substance and quantity",
+      "partial consecration",
+      "division",
+      "divine power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e152"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e254": {
+    "summary": "Answers the first opinion's first reason: though substance has no formal parts but quantity, the substance under one part of the quantity is distinct in position from that under another. God could annihilate the one and keep the other with the whole quantity intact, so he can equally convert the one. The text has a 'non' ('non possit particulariter conuerti') that seems to contradict this argument.",
+    "claims": [
+      "Substance under one part of quantity is distinct in position from substance under another, and this is enough for partial conversion.",
+      "God could annihilate the substance under one part of the quantity while keeping the rest."
+    ],
+    "concepts": [
+      "substance and quantity",
+      "position",
+      "annihilation",
+      "partial consecration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e152",
+        "khj78y-q42707-d1e189"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e278": {
+    "summary": "Answers the second reason: one thing can become many without one quantity being divided into two, if the many have distinct quantities of their own. Nature generates four elements from one undivided compound by destroying its quantity; God could do the same while keeping the quantity whole.",
+    "claims": [
+      "One thing can become many without division of its quantity, as when four elements come from one compound."
+    ],
+    "concepts": [
+      "division",
+      "generation",
+      "substance and quantity",
+      "divine power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e152"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e300": {
+    "summary": "Rejects an evasion by which only division into remaining parts, not into parts that do not remain, needs a division of quantity: nothing but a quantified thing is really divided in either case. Generation and conversion stand or fall together, so if part of the bread's substance cannot be generated into something else without dividing the quantity, it cannot be converted either.",
+    "claims": [
+      "Whatever cannot be the starting point of generation cannot be the starting point of conversion."
+    ],
+    "concepts": [
+      "division",
+      "generation",
+      "conversion",
+      "substance and quantity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e278"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e323": {
+    "summary": "States Palude's own solution: partial conversion is not strictly a division. The substance of the bread as it stands under one part of its quantity is converted into the body of Christ, whose quantity is distinct from the bread's, while the same substance remains as it stands under the other part, just as one piece of wood without its quantity could become two by generation rather than division.",
+    "claims": [
+      "One and the same substance of bread can be converted as it stands under one part of its quantity and remain as it stands under another."
+    ],
+    "concepts": [
+      "partial consecration",
+      "transubstantiation",
+      "substance and quantity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e189",
+        "khj78y-q42707-d1e300"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e349": {
+    "summary": "Confirms this from the opponents' own view that substance and quality are extended in the same way: fire applied to one side of water destroys the cold there and not on the other side, though the quantity is undivided. It does not follow that the substance has parts of its own besides quantity. When wood is divided there are two multiplications but one division: quantity is divided and multiplied, while substance is multiplied in itself and divided only as the subject of quantity.",
+    "claims": [
+      "Just as heat destroys cold in one side of undivided water, God can convert substance in part without dividing the quantity.",
+      "Substance is multiplied in itself but is divided only as the subject of quantity."
+    ],
+    "concepts": [
+      "substance and quantity",
+      "quality",
+      "division",
+      "partial consecration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e152",
+        "khj78y-q42707-d1e323"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e404": {
+    "summary": "Second opinion on partial consecration: several priests can do it only if each marks out his part. A priest who intends just 'half' has no more reason to consecrate the right half than the left, and since he does not intend both he consecrates neither. If the part is marked by sense or imagination everything required is present; Palude adds that it is hard to see how sense could mark one of two continuous parts exactly, though a host with lines or a circle makes it easy.",
+    "claims": [
+      "On this opinion, an intention to consecrate an unspecified half consecrates nothing, because it fails to determine the matter.",
+      "A part of a host that is marked out can be consecrated, though the senses can hardly mark a part of a continuous whole precisely."
+    ],
+    "concepts": [
+      "intention of the minister",
+      "determinate matter",
+      "partial consecration",
+      "continuum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e152"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e461": {
+    "summary": "Third opinion, which the paragraph supports: it is enough to mark out the part by intellect, for instance the half on one's own side of a plain host. A blind priest can consecrate, and so can one who does not see the hosts lying under others, so sensory marking is not needed. What separates one part of a continuum from another is, moreover, indivisible, and so is grasped by the intellect and not by the senses.",
+    "claims": [
+      "A part of the host can be determined for consecration by the intellect alone, without being marked by the senses.",
+      "The boundary between parts of a continuum is indivisible and is grasped by intellect, not by sense."
+    ],
+    "concepts": [
+      "intention of the minister",
+      "intellect and sense",
+      "continuum",
+      "indivisibles",
+      "partial consecration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e404"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e518": {
+    "summary": "Turns to whether several priests can consecrate the whole of the same host. The first view says yes, even if they do not speak the words together: new priests are placed in the rank of the apostles who ate with Christ at the Supper, and in some churches they concelebrate with the bishop. The host is not consecrated twice, since according to Innocent III all refer their intention to the same instant. Critics reply that it is not certain that the apostles celebrated, and that new priests should communicate with the bishop, not concelebrate.",
+    "claims": [
+      "On the first view, concelebrants consecrate the same host together by referring their intention to one instant, even if their words do not coincide."
+    ],
+    "concepts": [
+      "concelebration",
+      "intention of the minister",
+      "Innocent III",
+      "ordination",
+      "Last Supper"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e118",
+        "khj78y-q42707-d1e152"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e564": {
+    "summary": "Continues the critics' case: where new priests are said to concelebrate, they in fact say the canon without the words of consecration, and a custom of saying these too would be an abuse. No one should exercise an order before the ordination is complete, and at the consecration the new priests have not yet received the laying on of hands with 'Receive the Holy Spirit'.",
+    "claims": [],
+    "concepts": [
+      "concelebration",
+      "ordination",
+      "laying on of hands",
+      "custom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e518"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e604": {
+    "summary": "Continues the critics' case: intention cannot make words take effect before or after they are spoken, or a priest could speak in the morning and consecrate at terce. So if the priests do not speak together, the first consecrates the whole and the rest merely repeat the words over consecrated matter.",
+    "claims": [],
+    "concepts": [
+      "efficacy of words",
+      "intention of the minister",
+      "instant of consecration",
+      "concelebration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e518"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e637": {
+    "summary": "Sets out the critics' own, second view: several priests can consecrate the same host only if they say the words together. Then everything necessary for the sacrament is present for each alike, and there is one consecration, not two, since the divine power can do one thing through one minister or several. If they do not coincide, the first does everything and the others nothing.",
+    "claims": [
+      "On the second view, several priests consecrate one host only if they pronounce the words simultaneously."
+    ],
+    "concepts": [
+      "concelebration",
+      "simultaneity",
+      "divine power",
+      "eucharistic consecration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e604"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e666": {
+    "summary": "Palude begins his defence of the first view. It is true that the apostles did not consecrate at the Supper, but they communicated and were told 'Do this in memory of me', which concelebration represents. The practice is not necessary, and communion alone would represent the Supper more closely; Thomas offers the point only as a fitting reason, or the churches that do otherwise would be sinning.",
+    "claims": [
+      "Concelebration of the newly ordained fittingly represents the Last Supper but is not necessary.",
+      "The apostles did not themselves consecrate at the Last Supper."
+    ],
+    "concepts": [
+      "concelebration",
+      "Last Supper",
+      "Thomas Aquinas",
+      "representation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e518"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e703": {
+    "summary": "Replies to the denial that there is such a custom: Innocent III is more to be believed, as he teaches how to direct the intention when saying the words and reports that the cardinal priests used to celebrate with the pope and receive communion from his hand. The critic is right only in this, that those who said the rest of the canon without the words of the form would consecrate nothing.",
+    "claims": [
+      "Innocent III's testimony establishes the custom of concelebration.",
+      "Those who omit the words of the form consecrate nothing."
+    ],
+    "concepts": [
+      "Innocent III",
+      "concelebration",
+      "custom",
+      "form of the eucharist"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e518",
+        "khj78y-q42707-d1e564"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e736": {
+    "summary": "Replies to the charge that the custom is an abuse: ordinarily an order should not be exercised before the rite is complete, but a custom that Rome knows, tolerates and even approves excuses it. Whoever has received the priestly character can consecrate, even if nothing further were added. The case is like Mass being celebrated within the dedication of a church.",
+    "claims": [
+      "One who has received the priestly character can consecrate even before the rite of ordination is complete.",
+      "A custom known and not condemned by the Roman church excuses concelebration by the newly ordained."
+    ],
+    "concepts": [
+      "sacramental character",
+      "custom",
+      "ordination",
+      "authority of the Roman church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e564"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e769": {
+    "summary": "Restates the critic's strongest objection, that several cannot consecrate if they speak at different times, because intention cannot hasten or delay the effect of the words; Palude admits that it is undoubtedly difficult.",
+    "claims": [],
+    "concepts": [
+      "intention of the minister",
+      "instant of consecration",
+      "concelebration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e604"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e786": {
+    "summary": "Palude's solution: the principal agent in the sacraments is God, who acts by will, so it is enough that the causes concur as God wills, and customs approved by a church ruled by the Spirit are presumed to agree with his will. Where the rite is concelebration, all intend the instant of the principal utterance, no one consecrates before the others, and the power of words already spoken remains in the air by divine conservation until the last has finished. This departs from the ordinary course, in which intention cannot shift the effect, and the Spirit could ordain it as he ordained different forms for different churches.",
+    "claims": [
+      "In concelebration all the priests consecrate together at the instant intended by all, even if their words do not coincide.",
+      "The sacraments' principal cause is God's will, so their causes need concur only as God wills.",
+      "The Holy Spirit can ordain different sacramental rites for different churches, and approved customs are presumed to conform to God's will."
+    ],
+    "concepts": [
+      "concelebration",
+      "divine will",
+      "sacramental causality",
+      "custom",
+      "intention of the minister"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e604",
+        "khj78y-q42707-d1e769"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e873": {
+    "summary": "Answers the claim that if the consecrating power were inherent in the words, several could not consecrate even by speaking together, as natural agents acting together only produce a more intense effect. Where the effect cannot be more intense, two sufficient causes acting together produce the same effect as one, as with two people baptizing one person. The consecration is therefore from both, and no greater than from one; Palude proves it by the critic's own principle that the sacrament follows when all its requirements are present.",
+    "claims": [
+      "Two sufficient causes acting together can produce one and the same effect when the effect admits no degrees.",
+      "A consecration by several priests is from each of them and is no greater than a consecration by one."
+    ],
+    "concepts": [
+      "sacramental causality",
+      "concurrent causes",
+      "intensity of effects",
+      "concelebration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e637"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e925": {
+    "summary": "Turns the critic's alternative against him: if the power is only God's assistance, he can act through one or several as he pleases, but then it should make no difference whether they speak together or in succession. God could even have ordained that the conversion should occur only when two or three spoke one after another.",
+    "claims": [
+      "If the power of the sacraments is God's assistance alone, simultaneous and successive utterance make no difference to concelebration."
+    ],
+    "concepts": [
+      "divine assistance",
+      "sacramental causality",
+      "causa sine qua non",
+      "concelebration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e637",
+        "khj78y-q42707-d1e873"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e947": {
+    "summary": "Answers the critic's further objection: even if there is a power in the sacraments, many agents can concur in one effect, each doing the whole. When God or a universal agent acts with a particular one, the effect is not split into parts but is wholly from all; this is necessary with essentially ordered agents, and possible accidentally with others.",
+    "claims": [
+      "Several agents can each cause the whole of one effect without dividing it into parts."
+    ],
+    "concepts": [
+      "concurrent causes",
+      "essentially ordered causes",
+      "divine concurrence",
+      "sacramental causality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e873"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e971": {
+    "summary": "Begins the reply to a second argument by comparison with works of grace, in which one and the same thing is from several causes; the sentence runs on into the next paragraph.",
+    "claims": [],
+    "concepts": [
+      "works of grace",
+      "concurrent causes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e947"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e978": {
+    "summary": "Completes the sentence begun in the previous paragraph: one and the same meritorious work is wholly from God and wholly from free choice, though God alone would suffice. In nature too, two equal heaters, each sufficient, would together produce in a disposed body the same single degree of heat as one alone, though this is accidental and not necessary. So it is with several priests and one consecration.",
+    "claims": [
+      "One meritorious work is wholly from God and wholly from free choice.",
+      "Two sufficient natural causes can accidentally produce the same single effect as one."
+    ],
+    "concepts": [
+      "merit",
+      "free choice",
+      "divine concurrence",
+      "concurrent causes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e947",
+        "khj78y-q42707-d1e971"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e1001": {
+    "summary": "Judges the arguments made at the start inconclusive. That one priest can consecrate many hosts does not entail that many can consecrate one, for a man has many sons but not many fathers; and one movable thing is not moved at once by several complete movers, except accidentally.",
+    "claims": [
+      "That one priest can consecrate many hosts does not prove that many priests can consecrate one."
+    ],
+    "concepts": [
+      "concelebration",
+      "agent and patient",
+      "unity of motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e118",
+        "khj78y-q42707-d1e141",
+        "khj78y-q42707-d1e978"
+      ]
+    }
+  },
+  "khj78y-q42707-d1e1019": {
+    "summary": "Answers the argument from several actions with one end point: several immediate actions cannot have a single end point at once, but several remote ones can. In concelebration there is one consecration, whose immediate term is the conversion and the presence of Christ's body, but as many utterances as there are speakers; these can be called consecrations as the many alterations that lead to one generation can be called generation.",
+    "claims": [
+      "In concelebration there are many utterances but one consecration, whose term is the conversion and presence of Christ's body."
+    ],
+    "concepts": [
+      "concelebration",
+      "action and its term",
+      "transubstantiation",
+      "alteration and generation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "khj78y-q42707-d1e118"
+      ]
+    }
+  }
+}
